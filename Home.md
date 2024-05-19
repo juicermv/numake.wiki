@@ -1,3 +1,3 @@
 Welcome to the numake wiki!
 
-WIP
+Check out the [[walkthrough]]!
